@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+    <html>
+        <h1>Here's all the buzz about honeybees</h1>
+        <body>The Domestic Honeybee 
+            (Apis mellifera),also Frequently spelled
+            "honey bee" and known scientifically as 
+            the Europian or western honeybee,is the most 
+            common of the nine species of honey-producing 
+            bees.It is native to Africa,Europe and 
+            Middle East
+            
+            BeeKeeping, or apiculture,is human management 
+            of honey bee colonies. The practice dates 
+            back to almost 9,000 years ago,according to a 2015 
+            paper published 
+            in the journal Nature
+            Morden beeKeepers use human-made bee hives 
+            that are typically boxes with rowes of 
+            wooden farmes that bee fill with wax 
+            honeycomb.The hives are designed to gve beeKeepers
+            access to collect honey and help maintain the nest
+
+            <h2>Why Honeybees are important</h2>
+
+            Honeybees produse several products that are useful 
+            to people,notably honey and beeswax. There is a 
+            saying among beeKeepers:''With a bee.you can use
+            everything butthe buzz,''said Sue Garing,a
+             commerical beeKeepers who owns and operates a honey
+             business is KirKwood,New York.
+        <!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+</body>
+    </html>
